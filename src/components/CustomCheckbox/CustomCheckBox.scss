@@ -1,0 +1,14 @@
+.form-check {
+    display: flex !important;
+    flex-direction: column;
+    padding-left: 0px !important;
+  
+    .check-input-container {
+      display: flex;
+      align-items: center;
+  
+      .form-check-input {
+        margin: 0px 8px 0px 0px !important;
+      }
+    }
+  }

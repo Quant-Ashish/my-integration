@@ -1,0 +1,771 @@
+.homeContainer {
+  height: calc(100vh - (89.13px + 46px));
+}
+
+.mainContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // height: 80vh;
+  width: 100%;
+  // padding-top: 8em;
+  // padding-bottom: 8em;
+  // background-image: url("../../../assets/images/homeTwoBG.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  // background-position: ;
+  font-family: var(--pf);
+}
+
+.maintaglineText {
+  font-size: var(--s50);
+  line-height: 75px;
+  font-family: var(--tf);
+  letter-spacing: 0.05em;
+}
+
+.highlightedText {
+  font-size: var(--s50);
+  line-height: 75px;
+  font-family: var(--tfm);
+  letter-spacing: 0.05em;
+}
+
+.flexGrow {
+  flex-grow: 1;
+}
+
+.maintaglineContainer {
+  width: 100%;
+}
+
+.maintaglineDescriptionText {
+  font-size: var(--s30);
+  line-height: 36px;
+  font-family: var(--tf);
+  letter-spacing: 0.05em;
+  max-width: 800px;
+}
+
+.ourProductsAndServicesText {
+  font-family: var(--tfb);
+  font-size: var(--s25);
+  line-height: 28px;
+  letter-spacing: 0.05em;
+  color: rgba(29, 27, 32, 0.4);
+}
+
+.contactOptions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contactOptionText {
+  color: var(--pc);
+  font-size: var(--s6);
+  line-height: 19px;
+}
+
+.divider {
+  border-right: 1px solid rgba(29, 27, 32, 0.6);
+  height: 20px;
+}
+
+.section-why-do-you-need {
+  padding: 60px 0;
+}
+
+.aboutInsurance {
+  background-color: var(--pc);
+  box-shadow: 4px 4px 12px 0px var(--pc26d);
+  padding: 70px;
+  // padding-left: 120px;
+  // padding-right: 120px;
+  border-radius: 66px;
+  margin-bottom: 90px;
+}
+
+.whyDoYouNeedInsuranceText {
+  font-size: var(--s1);
+  line-height: 44px;
+  letter-spacing: 0.1 px;
+  color: rgba(29, 27, 32, 0.8);
+}
+
+.whyDoYouNeedInsuranceReasonText {
+  font-size: var(--s4);
+  line-height: 30px;
+  color: rgba(29, 27, 32, 0.8);
+}
+.exploreTextArtical {
+  font-size: var(--s19);
+  line-height: 40px;
+  letter-spacing: 0.1 px;
+  color: rgba(29, 27, 32, 1);
+}
+// .exploreTextArticalDetails {
+//     font-size: var(--s4);
+//     line-height: 30px;
+//     color: rgba(29, 27, 32, 0.8);
+//   }
+.btn-trans {
+  background-color: transparent !important;
+  border-color: transparent !important;
+}
+
+.traveInsuranceButton {
+  background-color: #b4efc1;
+  color: rgba(29, 27, 32, 0.8);
+  font-size: var(--s5);
+  line-height: 28px;
+  border: 3px solid var(--wc);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.termAndConditionText {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--s5);
+  line-height: 28px;
+}
+
+.aboutInsuranceDiscountText {
+  color: var(--wc);
+  font-size: var(--s25);
+  line-height: 63.28px;
+  letter-spacing: 0.1 px;
+}
+
+.aboutInsuranceDescriptionText {
+  color: var(--wc);
+  font-size: var(--s5);
+  line-height: 28px;
+}
+
+.applyNowText {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: var(--s5);
+  line-height: 20px;
+  letter-spacing: 0.1 px;
+}
+
+.btn-lg {
+  font-size: var(--s5);
+  line-height: 20px;
+  letter-spacing: 0.1 px;
+}
+
+.btn.outline {
+  background: none;
+  padding: 15px 25px;
+}
+
+.btn-primary.outline {
+  border: 1px solid var(--wc);
+  color: var(--wc);
+  border-radius: 92px;
+}
+
+.btn-custom {
+  background-color: transparent !important;
+  border-color: transparent !important;
+}
+
+.viewMoreButtonText {
+  font-size: var(--s5);
+  line-height: 20px;
+  letter-spacing: 0.1px;
+  text-decoration: none;
+}
+.partOftheChang-text {
+  font-size: var(--s18);
+  line-height: 44px;
+  font-weight: '400' !important;
+  letter-spacing: 0.1px;
+  color: 'rgba(29, 27, 32, 1)';
+}
+.whole-idea-text {
+  font-size: var(--s5);
+  line-height: 24px;
+  font-weight: '500';
+
+  color: 'rgba(29, 27, 32, 1)';
+}
+.input-border {
+  border-radius: 12px;
+}
+/* Custom style */
+.accordion-button::after {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='%23333' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill-rule='evenodd' d='M8 0a1 1 0 0 1 1 1v6h6a1 1 0 1 1 0 2H9v6a1 1 0 1 1-2 0V9H1a1 1 0 0 1 0-2h6V1a1 1 0 0 1 1-1z' clip-rule='evenodd'/%3e%3c/svg%3e") !important;
+  // transform: scale(.7) !important;
+}
+.accordion-button:not(.collapsed)::after {
+  // background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAC1JREFUWEft0EERAAAAAUH6lxbDZxU4s815PffjAAECBAgQIECAAAECBAgQIDAaPwAh6O5R/QAAAABJRU5ErkJggg==") !important;
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='%4A4FC4' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill-rule='evenodd' d='M0 8a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H1a1 1 0 0 1-1-1z' clip-rule='evenodd'/%3e%3c/svg%3e") !important;
+}
+.accordion-button:not(.collapsed) {
+  background-color: #fbf9fe !important;
+  box-shadow: 0px 1px 16px 0px #1968b31a inset !important;
+}
+.accordion-collapse.collapse.show {
+  background-color: #fbf9fe !important;
+  box-shadow: 0px 1px 16px 0px #1968b31a inset !important;
+}
+.accordion-header .accordion-button {
+  font-size: var(--s4);
+  font-weight: 600;
+  line-height: 30px;
+  letter-spacing: 0em;
+}
+.accordion-body {
+  font-size: var(--s5);
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.12px;
+  text-align: left;
+}
+
+.top_articles {
+  color: var(--pc);
+  font-size: var(--s4);
+  font-weight: 600;
+  line-height: 28px;
+}
+
+// .customIconButton {
+//   box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+//     rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+// }
+
+.customIconText {
+  color: #1d1b20;
+  font-size: var(--s20);
+  line-height: 18px;
+  font-family: var(--tfb);
+  letter-spacing: 0.05em;
+}
+
+.customIconTextHover {
+  color: var(--pc);
+  font-size: var(--s20);
+  line-height: 18px;
+  font-family: var(--tfb);
+  letter-spacing: 0.05em;
+}
+
+.customIconButtonHover {
+  // box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+  //   rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+  //   rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  box-shadow: var(--sc30) 0px 19px 38px, var(--sc30) 0px 15px 12px;
+
+  // box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+  //   rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+  //   rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px,
+  //   rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px,
+  //   rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+  // // box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  // box-shadow: rgba(202, 159, 16, 0.3) 0px 19px 38px, rgba(229, 243, 35, 0.22) 0px 15px 12px;
+  border-radius: var(--s40);
+}
+// {
+//   font-size: var(--s4);
+//   font-weight: 600;
+//   line-height: 30px;
+// }
+
+@media only screen and (min-width: 280px) and (max-width: 320px) {
+  .mainContainer {
+    padding-top: 4em;
+    padding-bottom: 2em;
+  }
+  //   .maintaglineText {
+  //     font-size: var(--s3) !important;
+  //     line-height: 42px !important;
+  //     font-family: var(--tfb);
+  //   }
+  //   .maintaglineDescriptionText {
+  //     font-size: var(--s6) !important;
+  //     line-height: 28px !important;
+  //   }
+  .aboutInsurance {
+    padding: 30px !important;
+  }
+  //   .ourProductsAndServicesText {
+  //     font-size: var(--s34) !important;
+  //   }
+  .traveInsuranceButton {
+    font-size: var(--s34) !important;
+    line-height: 22px !important;
+  }
+  .termAndConditionText {
+    font-size: var(--s34) !important;
+    line-height: 22px !important;
+  }
+  .aboutInsuranceDiscountText {
+    font-size: var(--s4) !important;
+    line-height: 34px !important;
+  }
+  .aboutInsuranceDescriptionText {
+    font-size: var(--s32) !important;
+    line-height: 24px !important;
+  }
+  .applyNowText {
+    font-size: var(--s7) !important;
+  }
+  .whyDoYouNeedInsuranceText {
+    font-size: var(--s3) !important;
+    line-height: 38px !important;
+  }
+  .whyDoYouNeedInsuranceReasonText {
+    font-size: var(--s7) !important;
+  }
+  .customCardHeadertext {
+    font-size: var(--s10) !important;
+  }
+  .customCardBodytext {
+    font-size: var(--s34) !important;
+    line-height: 22px;
+  }
+  .articleBody {
+    font-size: var(--s7) !important;
+  }
+  .accordion-header .accordion-button {
+    font-size: var(--s9) !important;
+  }
+  .accordion-body {
+    font-size: var(--s34) !important;
+  }
+  .section-why-do-you-need {
+    padding: 4px 0;
+  }
+  .exploreTextArtical {
+    font-size: var(--s3) !important;
+  }
+  .viewMoreButtonText {
+    font-size: var(--s7) !important;
+  }
+  .partOftheChang-text {
+    font-size: var(--s3) !important;
+    line-height: 40px !important;
+  }
+  .whole-idea-text {
+    font-size: var(--s34) !important;
+  }
+}
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (min-width: 321px) and (max-width: 480px) {
+  .mainContainer {
+    padding-top: 4em;
+    padding-bottom: 2em;
+  }
+  //   .maintaglineText {
+  //     font-size: var(--s17) !important;
+  //     line-height: 50px;
+  //     font-family: var(--tfb);
+  //   }
+  .footer-ourServices-title {
+    font-size: var(--s10);
+  }
+  //   .maintaglineDescriptionText {
+  //     font-size: var(--s7);
+  //     line-height: 32px;
+  //   }
+  //   .ourProductsAndServicesText {
+  //     font-size: var(--s9);
+  //   }
+  .traveInsuranceButton {
+    font-size: var(--s5);
+    line-height: 25px;
+  }
+  .termAndConditionText {
+    font-size: var(--s5);
+    line-height: 25 px;
+  }
+  .aboutInsurance {
+    padding: 36px;
+  }
+  .aboutInsuranceDiscountText {
+    font-size: var(--s3);
+    line-height: 38px;
+  }
+  .aboutInsuranceDescriptionText {
+    font-size: var(--s34);
+    line-height: 26px;
+  }
+  .whyDoYouNeedInsuranceText {
+    font-size: var(--s17);
+    line-height: 40px;
+  }
+  .whyDoYouNeedInsuranceReasonText {
+    font-size: var(--s5);
+  }
+  .customCardBodytext {
+    font-size: var(--s7);
+    line-height: 22px;
+  }
+  .accordion-header .accordion-button {
+    font-size: var(--s10);
+  }
+  .accordion-body {
+    font-size: var(--s7);
+  }
+  .exploreTextArtical {
+    font-size: var(--s17);
+  }
+  .viewMoreButtonText {
+    font-size: var(--s5);
+  }
+  .partOftheChang-text {
+    font-size: var(--s17);
+    line-height: 40px;
+  }
+  .whole-idea-text {
+    font-size: var(--s7);
+  }
+}
+.slick-slide img {
+  width: 100%;
+}
+@media only screen and (min-width: 481px) and (max-width: 600px) {
+  .mainContainer {
+    padding-top: 5em;
+    padding-bottom: 3em;
+  }
+  //   .maintaglineText {
+  //     font-size: var(--s25);
+  //     line-height: 55px;
+  //     font-family: var(--tfb);
+  //   }
+  //   .maintaglineDescriptionText {
+  //     font-size: var(--s10);
+  //   }
+  .aboutInsurance {
+    padding: 38px;
+  }
+  .aboutInsuranceDiscountText {
+    font-size: var(--s2);
+    line-height: 42px;
+  }
+  .aboutInsuranceDescriptionText {
+    font-size: var(--s8);
+  }
+  .whyDoYouNeedInsuranceReasonText {
+    font-size: var(--s10);
+  }
+}
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 601px) and (max-width: 767px) {
+  .mainContainer {
+    padding-top: 5em;
+    padding-bottom: 3em;
+  }
+  //   .maintaglineText {
+  //     font-size: var(--s40);
+  //     line-height: 55px;
+  //     font-family: var(--tfb);
+  //   }
+  //   .maintaglineDescriptionText {
+  //     font-size: var(--s4);
+  //   }
+  .aboutInsurance {
+    padding: 30px;
+  }
+  .aboutInsuranceDiscountText {
+    font-size: var(--s17);
+    line-height: 48px;
+  }
+  .aboutInsuranceDescriptionText {
+    font-size: var(--s5);
+  }
+  .whyDoYouNeedInsuranceReasonText {
+    font-size: var(--s4);
+  }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  //   .maintaglineText {
+  //     font-size: var(--s48);
+  //     font-family: var(--tfb);
+  //   }
+  //   .maintaglineDescriptionText {
+  //     font-size: var(--s13);
+  //   }
+  .aboutInsuranceDiscountText {
+    font-size: var(--s20);
+    line-height: 48px;
+  }
+  .aboutInsuranceDescriptionText {
+    font-size: var(--s5);
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  //   .maintaglineText {
+  //     font-size: var(--s48);
+  //     font-family: var(--tfb);
+  //   }
+  //   .maintaglineDescriptionText {
+  //     font-size: var(--s13);
+  //   }
+  .aboutInsuranceDiscountText {
+    font-size: var(--s1);
+    line-height: 50px;
+  }
+  .whyDoYouNeedInsuranceReasonText {
+    font-size: var(--s10);
+  }
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+  //   .maintaglineText {
+  //     font-size: var(--s26);
+  //     font-family: var(--tfb);
+  //   }
+  //   .maintaglineDescriptionText {
+  //     font-size: var(--s16);
+  //   }
+  .aboutInsuranceDiscountText {
+    font-size: var(--s25);
+    line-height: 63.28px;
+  }
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: rgb(243 244 246);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: rgb(31 41 55);
+  margin-bottom: 2rem;
+}
+
+/* Base Button Styles */
+.squishy {
+  position: relative;
+  font-size: 1.875rem;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 250ms;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.squishy i {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+/* Classic Squishy */
+.squishy-classic {
+  background-color: #f0f0f0;
+  color: #242424;
+  border-radius: 0.5rem;
+  box-shadow: inset 0 1px 0 0 #f4f4f4, 0 1px 0 0 #efefef, 0 2px 0 0 #ececec,
+    0 4px 0 0 #e0e0e0, 0 5px 0 0 #dedede, 0 6px 0 0 #dcdcdc, 0 7px 0 0 #cacaca,
+    0 7px 8px 0 #cecece;
+}
+
+.squishy-classic:hover {
+  transform: translateY(4px);
+  box-shadow: inset 0 1px 0 0 #f4f4f4, 0 1px 0 0 #efefef, 0 1px 0 0 #ececec,
+    0 2px 0 0 #e0e0e0, 0 2px 0 0 #dedede, 0 3px 0 0 #dcdcdc, 0 4px 0 0 #cacaca,
+    0 4px 6px 0 #cecece;
+}
+
+/* Neon Squishy */
+.squishy-neon {
+  background-color: rgb(124 58 237);
+  color: white;
+  border-radius: 0.5rem;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.3),
+    0 2px 0 0 rgb(109 40 217), 0 4px 0 0 rgb(91 33 182),
+    0 6px 0 0 rgb(76 29 149), 0 8px 0 0 rgb(67 26 131),
+    0 8px 16px 0 rgba(147, 51, 234, 0.5);
+  overflow: hidden;
+}
+
+.squishy-neon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.2), transparent);
+}
+
+.squishy-neon:hover {
+  transform: translateY(4px);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.3),
+    0 1px 0 0 rgb(109 40 217), 0 2px 0 0 rgb(91 33 182),
+    0 3px 0 0 rgb(76 29 149), 0 4px 0 0 rgb(67 26 131),
+    0 4px 8px 0 rgba(147, 51, 234, 0.5);
+}
+
+.squishy-neon:hover i {
+  animation: bounce 1s infinite;
+}
+
+/* Candy Squishy */
+.squishy-candy {
+  background: linear-gradient(
+    to bottom right,
+    rgb(244 114 182),
+    rgb(248 113 113)
+  );
+  color: white;
+  border-radius: 9999px;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.4), 0 2px 0 0 #f472b6,
+    0 4px 0 0 #f43f5e, 0 6px 0 0 #e11d48, 0 8px 0 0 #be123c,
+    0 8px 16px 0 rgba(244, 114, 182, 0.5);
+}
+
+.squishy-candy:hover {
+  transform: translateY(4px);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.4), 0 1px 0 0 #f472b6,
+    0 2px 0 0 #f43f5e, 0 3px 0 0 #e11d48, 0 4px 0 0 #be123c,
+    0 4px 8px 0 rgba(244, 114, 182, 0.5);
+}
+
+.squishy-candy:hover i {
+  animation: pulse 1s infinite;
+}
+
+/* Cosmic Squishy */
+.squishy-cosmic {
+  background: linear-gradient(
+    to right,
+    rgb(49 46 129),
+    rgb(88 28 135),
+    rgb(88 28 135)
+  );
+  color: white;
+  border-radius: 0.5rem;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.2), 0 2px 0 0 #312e81,
+    0 4px 0 0 #1e1b4b, 0 6px 0 0 #0f172a, 0 8px 0 0 #020617,
+    0 8px 16px 0 rgba(49, 46, 129, 0.5);
+  overflow: hidden;
+}
+
+.squishy-cosmic::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=400&fit=crop');
+  background-size: cover;
+  opacity: 0.3;
+  mix-blend-mode: overlay;
+}
+
+.squishy-cosmic:hover {
+  transform: translateY(4px);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.2), 0 1px 0 0 #312e81,
+    0 2px 0 0 #1e1b4b, 0 3px 0 0 #0f172a, 0 4px 0 0 #020617,
+    0 4px 8px 0 rgba(49, 46, 129, 0.5);
+}
+
+.squishy-cosmic:hover i {
+  animation: spin 1s infinite linear;
+}
+
+/* Tech Squishy */
+.squishy-tech {
+  background-color: rgb(5 150 105);
+  color: white;
+  border-radius: 0.5rem;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.3), 0 2px 0 0 #059669,
+    0 4px 0 0 #047857, 0 6px 0 0 #065f46, 0 8px 0 0 #064e3b,
+    0 8px 16px 0 rgba(5, 150, 105, 0.5);
+  overflow: hidden;
+}
+
+.squishy-tech::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  transform: translateX(-100%);
+  animation: shimmer 2s infinite;
+}
+
+.squishy-tech:hover {
+  transform: translateY(4px);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.3), 0 1px 0 0 #059669,
+    0 2px 0 0 #047857, 0 3px 0 0 #065f46, 0 4px 0 0 #064e3b,
+    0 4px 8px 0 rgba(5, 150, 105, 0.5);
+}
+
+.squishy-tech:hover i {
+  animation: bounce 1s infinite;
+}
+
+/* Animations */
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-25%);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}

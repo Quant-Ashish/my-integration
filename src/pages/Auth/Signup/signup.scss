@@ -1,0 +1,85 @@
+.allContainer {
+   height: 87vh;
+}
+
+.loginContainer {
+  // display: flex;
+  // justify-content: center;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  // align-items: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  // min-height: 80vh;
+  // min-height: 80dvh;
+}
+
+@property --angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.loginInputsContainer {
+  width: 100%;
+  // border: var(--s2) solid transparent;
+  // border-radius: var(--s24);
+  // box-shadow: -10px 0 10px -5px rgba(0, 0, 0, 0.2),
+  //   /* Left shadow */ 10px 0 10px -5px rgba(0, 0, 0, 0.2); /* Right shadow */
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+  position: relative;
+  border-radius: var(--s10);
+  background: linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(83.49deg, var(--sc25) -2.1%, var(--pc25) 99.57%) border-box;
+  .loginHeading {
+    font-family: var(--tfb);
+    font-size: clamp(var(--s12), 4vw, var(--s30));
+  }
+}
+
+// .loginInputsContainer::after,
+// .loginInputsContainer::before {
+//   content: '';
+//   position: absolute;
+//   background-image: conic-gradient(
+//     from var(--angle),
+//     transparent 70%,
+//     var(--sc),
+//     var(--sc90),
+//     var(--sc80),
+//     var(--sc70),
+//     var(--sc60),
+//     var(--sc50),
+//     var(--sc40),
+//     var(--sc30),
+//     var(--sc20),
+//     var(--sc10)
+//   );
+//   height: 102%;
+//   width: 102%;
+//   top: 50%;
+//   left: 50%;
+//   translate: -50% -50%;
+//   z-index: -1;
+//   border-radius: var(--s24);
+//   animation: 3s spin linear infinite;
+// }
+
+// .loginInputsContainer::before {
+//   filter: blur(1.5 rem);
+//   opacity: 0.5;
+// }
+
+// @keyframes spin {
+//   from {
+//     --angle: 0deg;
+//   }
+//   to {
+//     --angle: 360deg;
+//   }
+// }
+
+.customMainContainer {
+  background-color: rgb(250 250 253);
+}

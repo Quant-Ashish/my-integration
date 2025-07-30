@@ -1,0 +1,84 @@
+.tableHeaderText {
+  margin: 0 !important;
+  font-family: var(--tfb);
+}
+
+.tab-link {
+  border: none;
+  background-color: var(--wc);
+}
+.tab-link.active {
+  border-bottom: 5px solid var(--sc);
+}
+
+.tab-title-text {
+  font-family: var(--tf);
+}
+
+.tab-active {
+  background-color: var(--ac);
+  color: var(--tac) !important;
+}
+
+.tab-inActive {
+  background-color: var(--iac);
+  color: var(--tiac) !important;
+}
+
+.search-bar-container {
+  margin-top: 20px;
+}
+
+.search-bar-container .form-control {
+  border-radius: 8px;
+  box-shadow: none;
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+}
+.searchbtn {
+  background-color: var(--sc);
+  border: 1px solid var(--sc);
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+.react-datepicker-wrapper {
+  width: 100%;
+}
+.search-bar-container .input-group-text {
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+}
+
+.search-bar-container .input-group .form-control {
+  border-radius: 0;
+}
+
+.search-bar-container .input-group input:first-child {
+  border-radius: 0 0 0 0;
+}
+
+.search-bar-container .input-group input:last-child {
+  border-radius: 0 8px 8px 0;
+}
+
+@media (max-width: 768px) {
+  .search-bar-container .row > div {
+    margin-bottom: 10px;
+  }
+
+  .search-bar-container .input-group {
+    flex-direction: column;
+  }
+
+  .search-bar-container .input-group-text {
+    border-radius: 8px 8px 0 0;
+    width: 100%;
+  }
+
+  .search-bar-container .input-group input {
+    border-radius: 0 0 8px 8px;
+    width: 100%;
+  }
+}

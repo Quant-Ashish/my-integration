@@ -1,0 +1,88 @@
+.mfaContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  object-fit: contain;
+  background-image: url('../../../assets/images/updated/loginBack.png');
+  // background-size: cover;
+  background-size: contain;
+  background-repeat: no-repeat;
+  min-height: 80vh;
+  min-height: 80dvh;
+
+  .qrContainer {
+    border: var(--s2) solid transparent; /* Make space for the border */
+    border-radius: var(--s24);
+    background: linear-gradient(#fff, #fff) padding-box,
+      linear-gradient(83.49deg, var(--sc25) -2.1%, var(--pc25) 99.57%)
+        border-box;
+    width: 409px;
+    overflow: hidden;
+  }
+}
+
+.mfaInputsContainer {
+  width: 100%;
+  border: var(--s2) solid transparent; /* Make space for the border */
+  border-radius: var(--s24);
+  background: linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(83.49deg, var(--sc25) -2.1%, var(--pc25) 99.57%) border-box;
+  position: relative;
+
+  .mfaHeading {
+    font-family: var(--tfb);
+    font-size: clamp(var(--s12), 4vw, var(--s30));
+  }
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.mfaInputsContainer::after,
+.mfaInputsContainer::before {
+  content: '';
+  position: absolute;
+  background-image: conic-gradient(
+    from var(--angle),
+    transparent 70%,
+    var(--sc),
+    var(--sc90),
+    var(--sc80),
+    var(--sc70),
+    var(--sc60),
+    var(--sc50),
+    var(--sc40),
+    var(--sc30),
+    var(--sc20),
+    var(--sc10)
+  );
+  height: 102%;
+  width: 102%;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  border-radius: var(--s24);
+  animation: 3s spin linear infinite;
+}
+
+.mfaInputsContainer::before {
+  filter: blur(1.5 rem);
+  opacity: 0.5;
+}
+
+.messagediv{
+  margin-top: 150px
+}
+@keyframes spin {
+  from {
+    --angle: 0deg;
+  }
+  to {
+    --angle: 360deg;
+  }
+}

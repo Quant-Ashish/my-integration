@@ -1,0 +1,17 @@
+.top-pane {
+  background-color: hsl(225, 6%, 25%);
+  border-radius: 15px;
+}
+
+.pane {
+  height: 50vh;
+  display: flex;
+  border-radius: 15px;
+}
+
+.panels {
+    height: 50vh;
+    display: flex;
+    flex-grow: 1;
+  flex-basis: 0;
+}

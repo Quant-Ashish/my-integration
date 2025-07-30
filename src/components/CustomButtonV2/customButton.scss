@@ -1,0 +1,47 @@
+.customButton {
+  border: 1px solid var(--txtOneC) !important;
+  border-radius: var(--s10) !important;
+  padding: 10px 20px 10px 20px !important;
+}
+
+.customButtonFilledV2 {
+  border-radius: var(--s25) !important;
+  // padding: 5px !important;
+  background-color: var(--pc) !important;
+}
+
+.buttonTitleTextV2 {
+  font-size: var(--s15);
+  line-height: var(--s24);
+  font-family: var(--tf);
+  color: var(--wc);
+}
+
+.customButtonFilled {
+  border-radius: var(--s10) !important;
+  padding: 10px 20px 10px 20px !important;
+  background-color: var(--pc) !important;
+}
+
+.buttonTitleTextFilled {
+  font-size: var(--s18);
+  line-height: var(--s24);
+  font-family: var(--tf);
+  color: var(--wc);
+}
+
+.buttonTitleText {
+  font-size: var(--s18);
+  line-height: var(--s24);
+  font-family: var(--tf);
+  color: var(--pc);
+}
+
+.sidebarApplyFilterButton {
+  padding: 16px 0px 0px 0px !important;
+}
+@media only screen and (min-width: 321px) and (max-width: 480px) {
+  .customButton {
+    width: 140px !important;
+  }
+}

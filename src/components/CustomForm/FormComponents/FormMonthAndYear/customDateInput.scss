@@ -1,0 +1,60 @@
+.custom-date-input-group {
+  // box-shadow: 0px 1px 4px 0px var(--pc40d) inset !important;
+}
+
+.custom-calendar-icon-container {
+  box-shadow: 1px 1px 4px 0px var(--pc40d) inset !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 1.25rem !important;
+  border-radius: 0.6rem !important;
+  border-right: none;
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  background-color: #ffffff !important;
+}
+
+.custom-date-input {
+  box-shadow: 0px 1px 4px 0px var(--pc40d) inset !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 1.25rem !important;
+  border-radius: 0.6rem !important;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ced4da;
+  color: #1d1b20;
+  background-color: #ffffff !important;
+  cursor: pointer;
+}
+
+.custom-date-error-input {
+  box-shadow: 0px 1px 4px 0px var(--pc40d) inset !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 1.25rem !important;
+  border-radius: 0.6rem !important;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  color: #1d1b20;
+  background-color: #ffffff !important;
+  cursor: pointer;
+  box-shadow: 0px 0px 4px 1px var(--ec) inset !important;
+}
+
+.custom-date-input-placeholder {
+  box-shadow: 0px 1px 4px 0px var(--pc40d) inset !important;
+  padding: 0.5rem 1rem !important;
+  font-size: 1.25rem !important;
+  border-radius: 0.6rem !important;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ced4da;
+  color: rgba(29, 27, 32, 0.6);
+  background-color: #ffffff !important;
+  cursor: pointer;
+}
+
+.react-datepicker-wrapper {
+  width: 100%;
+}

@@ -1,0 +1,67 @@
+.success {
+  border-bottom: 16px solid #aadab4;
+  box-shadow: 0px 1px 4px 0px var(--fubs);
+  border-radius: 12px;
+  gap: 10px;
+  padding: 32px;
+}
+// .fileuploadcontainer{
+//   box-shadow: 0px 1px 4px 0px var(--fubs) inset;
+// }
+.failed {
+  border-bottom: 16px solid #db897e;
+  box-shadow: 0px 1px 4px 0px var(--pc40d) inset;
+  border-radius: 12px;
+  gap: 10px;
+  padding: 16px;
+}
+.initial {
+  border-bottom: 16px solid var(--fu);
+  box-shadow: 0px 1px 4px 0px var(--fubs) inset;
+  border-radius: 12px;
+  gap: 10px;
+  padding: 16px;
+}
+
+.iconContainer {
+  height: 34px;
+  width: 34px;
+  border-radius: 50px;
+  background: rgba(29, 27, 32, 0.08);
+}
+.click-upload {
+  color: var(--pc);
+  font-size: 16;
+  font-family: "roboto-regular";
+  font-weight: 600;
+}
+.d-and-d {
+  font-size: 16;
+  font-family: "roboto-regular";
+  font-weight: 500;
+}
+.max-file {
+  font-size: 14;
+  font-family: "roboto-regular";
+  font-weight: 600;
+}
+.support {
+  font-size: 14;
+  font-family: "roboto-regular";
+  font-weight: 400;
+}
+@media only screen and (min-width: 280px) and (max-width: 320px) {
+  .click-upload {
+    font-size: var(--fs31);
+  }
+  .d-and-d {
+    font-size: var(--fs31);
+  }
+  .max-file {
+    font-size: var(--fs31);
+    justify-content: center;
+  }
+  .support {
+    font-size: var(--fs31);
+  }
+}

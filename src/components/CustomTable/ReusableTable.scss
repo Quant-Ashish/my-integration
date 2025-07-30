@@ -1,0 +1,239 @@
+/* Table Container */
+.table-container {
+  width: 100%;
+  margin-top: 20px;
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  background-color: #f9f9f9;
+}
+
+/* Table Styling */
+.reusable-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.reusable-table th,
+.reusable-table td {
+  padding: 10px;
+
+  text-align: left;
+  white-space: nowrap;
+}
+.record-count {
+  margin: 10px 10px;
+  font-size: 12px;
+  color: var(--txtTwoC);
+  text-align: left;
+  padding-right: 10px;
+}
+
+.reusable-table th {
+  background-color: var(--th);
+  color: var(--txtTwoC);
+  font-weight: 600;
+  font-size: 14px;
+
+  letter-spacing: 1px;
+}
+
+.reusable-table td {
+  background-color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--txtTwoC);
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* Hover Effect on Row */
+.reusable-table tr:hover {
+  background-color: #f1f3f6;
+  cursor: pointer;
+}
+
+/* Sortable Column Icons */
+.sort-icon {
+  margin-left: 5px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.sort-icon:hover {
+  color: #007bff;
+  transform: rotate(180deg);
+}
+
+/* Status Badge */
+.status-badge {
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.status-badge.active {
+  color: #28a745;
+}
+
+.status-badge.inactive {
+  color: #dc3545;
+}
+
+/* Checkbox Styling */
+input[type='checkbox'] {
+  cursor: pointer;
+}
+
+input[type='checkbox']:focus {
+  outline: none;
+}
+
+/* Action Buttons */
+.action-btn {
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: capitalize;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-right: 8px;
+}
+
+.action-btn:hover {
+  opacity: 0.9;
+}
+
+/* Pagination Container */
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+}
+.action-btn {
+  padding: 0;
+  font-size: 12px;
+  background-color: white;
+  color: grey;
+}
+/* Navigation Buttons (Prev/Next) */
+.pagination button {
+  padding: 8px 18px;
+  background-color: #5690dc;
+  color: white;
+  border: 2px solid #1a73e8;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.pagination button:disabled {
+  background-color: #bdbdbd;
+  border-color: #bdbdbd;
+  color: #757575;
+  cursor: not-allowed;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #185abc;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.pagination button .arrow {
+  margin: 0 5px;
+}
+
+/* Page Number Buttons */
+.pagination .page-number {
+  padding: 4px 8px;
+  background-color: #f1f1f1;
+  color: #1a73e8;
+  border: 2px solid #f1f1f1;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease-in-out;
+}
+
+.pagination .page-number.active {
+  background-color: var(--ab);
+  color: var(--txtTwoC);
+  border-color: var(--ab);
+ font-family: var(--tfb);
+}
+
+.pagination .page-number:hover:not(.active) {
+  background-color: #e1e1e1;
+  color: #1a73e8;
+}
+
+/* Ellipses for large number of pages */
+.pagination .ellipsis {
+  padding: 4px 6px;
+  color: #757575;
+  font-weight: bold;
+  cursor: default;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .pagination button,
+  .pagination .page-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+/* Responsive Design */
+// @media (max-width: 600px) {
+//   .pagination button,
+//   .pagination .page-number {
+//     padding: 6px 12px;
+//     font-size: 12px;
+//   }
+// }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reusable-table th,
+  .reusable-table td {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .action-btn {
+    font-size: 12px;
+    padding: 6px 12px;
+    background-color: white;
+    color: grey;
+  }
+
+  .pagination {
+    /* flex-direction: column; */
+    // align-items: flex-start;
+  }
+
+  .pagination button {
+    margin-top: 5px;
+  }
+}

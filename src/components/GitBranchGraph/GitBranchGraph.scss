@@ -1,0 +1,197 @@
+/* Loading animation */
+.dot-flashing {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background-color: #58a6ff;
+  color: #58a6ff;
+  animation: dotFlashing 1s infinite linear alternate;
+  animation-delay: 0.5s;
+  margin: 10px auto;
+}
+
+.dot-flashing::before, .dot-flashing::after {
+  content: '';
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background-color: #58a6ff;
+  color: #58a6ff;
+}
+
+.dot-flashing::before {
+  left: -15px;
+  animation: dotFlashing 1s infinite alternate;
+  animation-delay: 0s;
+}
+
+.dot-flashing::after {
+  left: 15px;
+  animation: dotFlashing 1s infinite alternate;
+  animation-delay: 1s;
+}
+
+@keyframes dotFlashing {
+  0% {
+    background-color: #58a6ff;
+  }
+  50%, 100% {
+    background-color: rgba(88, 166, 255, 0.2);
+  }
+}
+
+/* Success animation */
+.success-animation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 5px;
+}
+
+.checkmark {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: block;
+  stroke-width: 3;
+  stroke: #fff;
+  stroke-miterlimit: 10;
+  margin: 5px auto;
+  box-shadow: 0 0 0 rgba(46, 164, 79, 0.4);
+  animation: checkmark-fill 0.4s ease-in-out 0.4s forwards, checkmark-scale 0.3s ease-in-out 0.9s both;
+}
+
+.checkmark__circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 3;
+  stroke-miterlimit: 10;
+  stroke: #2ea44f;
+  fill: none;
+  animation: checkmark-stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.checkmark__check {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: checkmark-stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes checkmark-stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes checkmark-scale {
+  0%, 100% {
+    transform: none;
+  }
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+  }
+}
+
+@keyframes checkmark-fill {
+  100% {
+    box-shadow: inset 0 0 0 100px #2ea44f;
+  }
+}
+
+.success-animation span {
+  color: #2ea44f;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Error animation */
+.error-animation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 5px;
+}
+
+.crossmark {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: block;
+  stroke-width: 3;
+  stroke: #fff;
+  stroke-miterlimit: 10;
+  margin: 5px auto;
+  box-shadow: 0 0 0 rgba(218, 54, 51, 0.4);
+  animation: crossmark-fill 0.4s ease-in-out 0.4s forwards, crossmark-scale 0.3s ease-in-out 0.9s both;
+}
+
+.crossmark__circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 3;
+  stroke-miterlimit: 10;
+  stroke: #da3633;
+  fill: none;
+  animation: crossmark-stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.crossmark__cross {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: crossmark-stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes crossmark-stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes crossmark-scale {
+  0%, 100% {
+    transform: none;
+  }
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+  }
+}
+
+@keyframes crossmark-fill {
+  100% {
+    box-shadow: inset 0 0 0 100px #da3633;
+  }
+}
+
+.error-animation span {
+  color: #da3633;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Pipeline status container */
+.pipeline-status {
+  margin-top: 10px;
+  padding: 5px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.pipeline-status.loading {
+  background-color: rgba(88, 166, 255, 0.1);
+}
+
+.pipeline-status.success {
+  background-color: rgba(46, 164, 79, 0.1);
+}
+
+.pipeline-status.error {
+  background-color: rgba(218, 54, 51, 0.1);
+}
